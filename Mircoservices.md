@@ -1,5 +1,5 @@
 * [user-service](https://github.com/airavata-courses/Zilean/wiki/User-Service)
-* Audit Service 
+* [audit-service](https://github.com/airavata-courses/Zilean/wiki/Audit-Service)
 * Session Service 
 * Weather Data Retrieval Service 
 * Frontend Service 

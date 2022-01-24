@@ -6,7 +6,7 @@ We are developing a full-stack microservice-based application, which supports a 
 
 * Client Frontend Frameworks: React
 * Client Backend Frameworks: NodeJS
-* Microservices built-in: Java, Python, NodeJS, Go
+* Microservices to built-in: Java, Python, NodeJS, Go
 * Messaging Queue: AWS SQS
 * Database: PostgreSQL, Redis.  
 * APIs: REST

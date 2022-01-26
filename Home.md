@@ -4,9 +4,9 @@ A micro-service based application to visualize weather forecasting in a graphica
 
 We are developing a full-stack microservice-based application, which supports a variety of different clients including desktop browsers, mobile browsers, and native mobile applications.
 
-* Client Frontend Frameworks: React
-* Client Backend Frameworks: NodeJS
-* Microservices to built-in: Java, Python, NodeJS, Go
+* Client Frontend Frameworks: NextJS
+* Client Backend Frameworks: NodeJS, Flask
+* Microservices to built-in: Java, Python, NodeJS
 * Messaging Queue: AWS SQS
 * Database: PostgreSQL, Redis.  
 * APIs: REST

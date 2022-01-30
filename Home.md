@@ -1,4 +1,4 @@
-A micro-service based application to visualize weather forecasting in a graphical way. 
+A micro-service-based application to visualize weather forecasting in a graphical way. 
 
 **The Design**
 
@@ -7,10 +7,10 @@ We are developing a full-stack microservice-based application, which supports a 
 * Client Frontend Frameworks: NextJS
 * Client Backend Frameworks: NodeJS, Flask
 * Microservices to built-in: Java, Python, NodeJS
-* Messaging Queue: AWS SQS
-* Database: PostgreSQL, Redis.  
+* Messaging Queue: Kafka
+* Database: PostgreSQL, Redis, Mongo  
 * APIs: REST
-* Async Communication: AWS SQS
+* Async Communication: Kafka
 * CI/CD: Jenkins
 
 **What can it do?**

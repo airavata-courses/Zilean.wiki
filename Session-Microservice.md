@@ -1,6 +1,6 @@
 Session microservice is mainly used to store authentication tokens of users. It maintains time-out tokens and updates the new tokens for users after it gets expired.
 
-## Working -
+## Working 
 * create-session API
  > This API will generate access-token for a specific user and store this in the collection session. This is used to keep track of user request logs. 
 * logout API

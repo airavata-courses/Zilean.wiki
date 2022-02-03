@@ -1,4 +1,4 @@
-Session microservice is mainly used to store authentication tokens of users. It maintains time-out tokens and updates the new tokens for users after it gets expired.
+The session microservice is mostly used to save user authentication tokens. It keeps track of the user's time-out token and replaces it with a new one when it expires.
 
 ## Working 
 * create-session API

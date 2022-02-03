@@ -6,7 +6,7 @@ Session microservice is mainly used to store authentication tokens of users. It 
 * logout API
  > Logout API is used to put current user access tokens into the collection to keep track of expired tokens. 
 * refresh API
- > Once the user login to the system it will assign one access token to that user for certain amount of time after that this token will get expire. 
+ > Once the user login to the system it will assign one access token to that user for a certain amount of time after that this token will get expire. 
  > So this API is used to keep track of that expired tokens and generate new tokens for users and update it into session collection
 
 
@@ -20,7 +20,7 @@ Session microservice is mainly used to store authentication tokens of users. It 
 * REST API
 * Database - MongoDB database
 
-## Server Port
+## Service Port
 port - 5004
 
 ## API 

@@ -1,6 +1,6 @@
 Session microservice is mainly used to store authentication tokens of users. It maintains time-out tokens and updates the new tokens for users after it gets expired.
 
-# Working -
+## Working -
 * create-session API
 - This API will generate access-token for a specific user and store this in the collection session. This is used to keep track of user request logs. 
 * logout API
@@ -10,20 +10,20 @@ Session microservice is mainly used to store authentication tokens of users. It 
 - So this API is used to keep track of that expired tokens and generate new tokens for users and update it into session collection
 
 
-# Dependencies 
+## Dependencies 
 * Spring boot framework
 * MongoDB
 
-# Tech
+## Tech
 * Java spring boot framework
 * JWT
 * REST API
 * Database - MongoDB database
 
-# Server Port
+## Server Port
 port - 5004
 
-# API 
+## API 
 https://documenter.getpostman.com/view/19319161/UVeDuTTk
 
 

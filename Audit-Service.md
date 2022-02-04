@@ -12,15 +12,15 @@ Install Postgres 11.6
 
 ## How to Run Application
 
-- Install npm of version 6.4.1
-- npm -v 
-- Install node v10
-- node -v
-- npm install 
-- npm run db:all:migrate
-- npm start
-- Create migration 
-    -  sequelize migration:generate --name [migraton-name]
+1. Install npm of version 6.4.1
+2. npm -v 
+3. Install node v10
+4. node -v
+5. npm install 
+6. npm run db:all:migrate
+7. npm start
+8. Create migration 
+      - sequelize migration:generate --name [migraton-name]
 
 ## Service port 
 Port - 5001

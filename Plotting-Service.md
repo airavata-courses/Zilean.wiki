@@ -15,5 +15,5 @@ A plotting service will be used to create the plot of weather data extracted. It
     - pipenv --python 3.8.9 (i.e This is used to create virtual environment of python v3.8.9)
     - pipenv shell (i.e Activates virtual environment)
     - pip install -r requirements.txt
-## Service Port:
+## Service Port
 Port - 5002

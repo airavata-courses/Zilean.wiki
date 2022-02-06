@@ -6,7 +6,7 @@
 
 #### Documentation
 * [Architecture](https://github.com/airavata-courses/Zilean/wiki/Architecture)
-* [Workflows & Use Case Diagram](https://github.com/airavata-courses/Zilean/blob/main/images/DFD_Diagram.jpg)
+* [Workflows & Use Case Diagram](https://github.com/airavata-courses/Zilean/wiki/Workflow)
 * [API Reference](https://github.com/airavata-courses/Zilean/wiki/API-References)
 * Microservices
    * [Front-end](https://github.com/airavata-courses/Zilean/wiki/Frontend)

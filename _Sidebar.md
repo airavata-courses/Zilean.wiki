@@ -1,3 +1,7 @@
+#### [Home](https://github.com/airavata-courses/Zilean/wiki)
+
+#### [Project 1](https://github.com/airavata-courses/Zilean/wiki/Milestone-1)
+
 ***
 
 #### Documentation

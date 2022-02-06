@@ -1,4 +1,3 @@
-### End Points
 * Registration
 > * POST http://localhost:5005/v1/user/signup
 > * RequestBody: {"email":"bob@gmail.com","password":"bob@5678"}

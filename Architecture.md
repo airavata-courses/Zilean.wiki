@@ -1,1 +1,1 @@
-![Architecture](https://github.com/airavata-courses/Zilean/blob/main/images/architecture.png)
+![Final Architecture](https://github.com/airavata-courses/Zilean/blob/main/images/architecture/zilean-architecture.png)

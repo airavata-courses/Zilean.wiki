@@ -19,3 +19,8 @@
 * [Local Installation](https://github.com/airavata-courses/Zilean/wiki/Local-Installation)
 
 ***
+
+### Other
+
+* [Meeting Notes](https://github.com/airavata-courses/scrapbook/wiki/Meeting-Notes)
+

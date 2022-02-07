@@ -22,5 +22,5 @@
 
 ### Other
 
-* [Meeting Notes](https://github.com/airavata-courses/scrapbook/wiki/Meeting-Notes)
+* [Meeting Notes](https://github.com/airavata-courses/Zilean/wiki/Meeting-Notes)
 

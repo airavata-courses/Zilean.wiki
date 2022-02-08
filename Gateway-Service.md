@@ -10,10 +10,10 @@ The gateway service is used to route requests to the correct API. Gateway is res
 * Go to the gateway-service folder
 * Install Pipenv 
  * For MAC
-        * brew install pipenv
-        * pipenv --python 3.8.9 (i.e This is used to create virtual environment of python v3.8.9)
-        * pipenv shell (i.e Activates virtual environment)
-        * pip install -r requirements.txt
+  * brew install pipenv
+  * pipenv --python 3.8.9 (i.e This is used to create virtual environment of python v3.8.9)
+  * pipenv shell (i.e Activates virtual environment)
+  * pip install -r requirements.txt
 
 * Now run the python app.py command 
 

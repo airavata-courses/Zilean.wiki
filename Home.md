@@ -14,7 +14,7 @@ We are developing a full-stack microservice-based application, which supports a 
 * Database: PostgreSQL, Redis, Mongo  
 * APIs: REST
 * Async Communication: Kafka
-* CI/CD: Jenkins
+* CI/CD: CircleCI
 
 ## What can it do?
 It can be viewed as a robust and highly scalable cloud-native solution to visualize maps like weather data with a variety of features like user dashboards with auditing metrics, async triggers, etc.

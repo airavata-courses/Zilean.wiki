@@ -1,7 +1,7 @@
 A graphical weather forecasting application built on top of microservices. We want to create an app that would provide weather data to the user for a specific date. This is the application that allows users to register, manage their audit histories, and obtain meteorological data via a gateway for secure and regulated data access. 
 
 ## How Does it Work?
-![Architecture](https://github.com/airavata-courses/Zilean/blob/main/images/DFD_Diagram.jpg)
+![Final Architecture](https://github.com/airavata-courses/Zilean/blob/main/images/architecture/zilean-architecture.png)
 
 ## The Design
 

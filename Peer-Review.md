@@ -10,4 +10,10 @@ https://github.com/airavata-courses/Zilean/issues/46
 https://github.com/airavata-courses/CoDist/issues/75
 ### Team DSDummies
 https://github.com/airavata-courses/DSDummies/issues/53
+### Team Scapsulators
+https://github.com/airavata-courses/scapsulators/issues/67
+### Team Garuda
+https://github.com/airavata-courses/garuda/issues/77
+### Team ampersand
+https://github.com/airavata-courses/ampersand/issues/28
 

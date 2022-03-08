@@ -18,6 +18,7 @@
    * [Plot Service](https://github.com/airavata-courses/Zilean/wiki/Plotting-Service)
    * [Audit Service](https://github.com/airavata-courses/Zilean/wiki/Audit-Service)
 * [Local Installation](https://github.com/airavata-courses/Zilean/wiki/Local-Installation)
+* [JMeter Installation](https://github.com/airavata-courses/Zilean/wiki/JMeter-Installation)
 
 ***
 

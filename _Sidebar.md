@@ -9,7 +9,7 @@
 * [Architecture](https://github.com/airavata-courses/Zilean/wiki/Architecture)
 * [Workflows & Use Case Diagram](https://github.com/airavata-courses/Zilean/wiki/Workflow-and-use-case)
 * [API Reference](https://github.com/airavata-courses/Zilean/wiki/API-References)
-* Microservices
+* [Microservices]
    * [Front-end](https://github.com/airavata-courses/Zilean/wiki/Frontend)
    * [Gateway](https://github.com/airavata-courses/Zilean/wiki/Gateway-Service)
    * [User Service](https://github.com/airavata-courses/Zilean/wiki/User-Service)
@@ -18,7 +18,7 @@
    * [Plot Service](https://github.com/airavata-courses/Zilean/wiki/Plotting-Service)
    * [Audit Service](https://github.com/airavata-courses/Zilean/wiki/Audit-Service)
 * [Local Installation](https://github.com/airavata-courses/Zilean/wiki/Local-Installation)
-* Scalability
+* [Scalability]
   * [JMeter Installation](https://github.com/airavata-courses/Zilean/wiki/JMeter-Installation)
   * [JMeter Test Results](https://github.com/airavata-courses/Zilean/wiki/Test-Results)
   * [Fault Tolerance](https://github.com/airavata-courses/Zilean/wiki/Fault-Tolerance)

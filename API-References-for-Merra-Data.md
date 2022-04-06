@@ -1,3 +1,4 @@
+### Direct API Call
 * Weather-Data-Retrieval 
 > * GET http://localhost:5003/v1/retrieve-data
 > * RequestBody:{

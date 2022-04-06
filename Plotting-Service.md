@@ -1,14 +1,23 @@
 ## Working
-A plotting service will be used to create the plot of weather data extracted. It will receive an s3 link for the image and this will plot weather data as per user request. 
+A plotting service will be used to create the plot of weather data extracted. Here we have used metpy to plot the nexrad data and matplotlib to plot the merra data. 
+
+Plotting Merra data -
+* Plot service will receive URL to download the merra data. 
+* This service will convert this extracted data into CSV format.
+* Then the converted data will be passed to the plotting function which will generate plot as per user input. 
 
 ## Tech 
 * Python Flask
 * AWS SDK for python boto3
 * REST API
 * MongoDB 
+* NetCDF4
+* Pandas
+* Matplotlib
+
 
 ## How to Run
-* Go to the gateway-service folder
+* Go to the plot-service folder
 * Install Pipenv
 * For MAC
     - brew install pipenv

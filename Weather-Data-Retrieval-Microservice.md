@@ -1,9 +1,10 @@
 ## Working 
 This service is mainly focused on retrieving weather data for users. Users can send specified dates and it will generate an s3 link for that data. 
+Users will select the type of request like Merra or NexRad which will be used here in data retrieval to generate the link and extract the data accordingly. 
 
 ## Technologies Used
 * Python Django Framework
-* NextRADAWS API
+* NexRADAWS API
 * REST API 
 * KAFKA
 

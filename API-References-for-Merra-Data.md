@@ -11,6 +11,31 @@
 "message": "Success"
 
 
+* Plot-Service 
+> * POST http://localhost:5002/v1/plots
+> * RequestBody:{"user_id":"fb01bd6e-634a-4fec-975e-14e9a9472732",
+   "request_id":"gahsj",
+   "url":"https://goldsmr4.gesdisc.eosdis.nasa.gov/data/MERRA2/M2I1NXLFO.5.12.4/2022/01/MERRA2_400.inst1_2d_lfo_Nx.20220123.nc4",
+   "type":"merra",
+   "original_request":{"date":"2022-01-23","hour":"10","type":"merra"}}
+> * Response:
+
+{
+
+    "message": "Success",
+    "plot_link": "http://localhost:4566/plots/gahsj.png",
+    "request_data": {
+        "original_request": {
+            "date": "2022-01-23",
+            "hour": "10",
+            "type": "merra"
+        },
+        "request_id": "gahsj",
+        "type": "merra",
+        "url": "https://goldsmr4.gesdisc.eosdis.nasa.gov/data/MERRA2/M2I1NXLFO.5.12.4/2022/01/MERRA2_400.inst1_2d_lfo_Nx.20220123.nc4",
+        "user_id": "fb01bd6e-634a-4fec-975e-14e9a9472732"
+    }
+}
 ### Gateway 
 * Weather-Data-Retrieval 
 > * POST http://127.0.0.1:5006/v1/weather/request

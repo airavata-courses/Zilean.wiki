@@ -10,6 +10,7 @@
 * [Architecture](https://github.com/airavata-courses/Zilean/wiki/Architecture)
 * [Workflows & Use Case Diagram](https://github.com/airavata-courses/Zilean/wiki/Workflow-and-use-case)
 * [API Reference](https://github.com/airavata-courses/Zilean/wiki/API-References)
+* [API Reference for Merra Data](https://github.com/airavata-courses/Zilean/wiki/API-References-for-Merra-Data)
 * Microservices
    * [Front-end](https://github.com/airavata-courses/Zilean/wiki/Frontend)
    * [Gateway](https://github.com/airavata-courses/Zilean/wiki/Gateway-Service)

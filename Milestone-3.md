@@ -27,13 +27,11 @@ After creating a master, we followed the below steps to deploy our Kubernetes cl
 
 ```
 git clone https://github.com/airavata-courses/Zilean.git
-
 ```
 3. Deploy cluster
 
 ```
 cd Zilean && kubectl apply -f dp
-
 ```
 
 After these steps, our Kubernetes cluster was deployed successfully. PFB screenshots for reference.

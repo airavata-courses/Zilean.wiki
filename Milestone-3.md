@@ -18,7 +18,7 @@ We have used existing data-retrieval and plotting services for plotting merra da
 
 ![Plot](https://github.com/airavata-courses/Zilean/blob/main/images/results.png)
 
-![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/nodes.png)
+![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/node.png)
 
 ![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/services.png)
 

@@ -12,8 +12,13 @@
 New endpoints for plotting MERRA data can be found here [here](https://github.com/airavata-courses/Zilean/wiki/API-References-for-Merra-Data)
 
 
+
+## Jetstream Deployment
+
+We have configured one jetstream instance as a Master node for deploying our Kubernetes cluster. 
 ![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/node.png)
 
+After creating a master, we followed [this](https://docs.jetstream-cloud.org/general/k8scluster/)article to install Kubernetes on the machine
 ![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/services.png)
 
 ![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/pods.png)

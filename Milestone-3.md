@@ -1,8 +1,8 @@
 ## Deliverables
 
-[x] Incorporate plotting the MERRA-2 dataset
-[x] Build CI-CD Pipelines for all the microservices.
-[x] Incorporate message queue based communication between the services
+- [x] Incorporate plotting the MERRA-2 dataset
+- [x] Build CI-CD Pipelines for all the microservices.
+- [x] Incorporate message queue based communication between the services
 
 ## Updated Architecture
 

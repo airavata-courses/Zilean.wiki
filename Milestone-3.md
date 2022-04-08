@@ -43,4 +43,3 @@ After these steps, our Kubernetes cluster was deployed successfully. PFB screens
 ![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/deployments.png)
 
 
-4. API Rate limiting for avoiding cascading failures. 

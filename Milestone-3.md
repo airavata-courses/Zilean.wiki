@@ -20,11 +20,21 @@ We have configured one jetstream instance as a Master node for deploying our Kub
 ![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/node.png)
 
 After creating a master, we followed the below steps to deploy our Kubernetes cluster
+
 1. Install Kubernetes on the machine - We followed [this](https://docs.jetstream-cloud.org/general/k8scluster/) article to install Kubernetes on the machine. 
+
 2. Get our YAML file onto the machine
-''''''
+
+```
+git clone https://github.com/airavata-courses/Zilean.git
+
+```
 3. Deploy cluster
-''''
+
+```
+cd Zilean && kubectl apply -f dp
+
+```
 
 After these steps, our Kubernetes cluster was deployed successfully. PFB screenshots for reference.
 

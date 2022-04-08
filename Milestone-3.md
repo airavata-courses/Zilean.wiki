@@ -4,7 +4,7 @@
 2. Build CI-CD Pipelines for all the microservices.
 3. Incorporate message queue based communication between the services
 
-## Updates Architecture
+## Updated Architecture
 
 ![Architecture for Merra Data](https://github.com/airavata-courses/Zilean/blob/main/images/architecture/MerraArchitechture.jpeg)
 

@@ -18,4 +18,11 @@ We have used existing data-retrieval and plotting services for plotting merra da
 
 ![Plot](https://github.com/airavata-courses/Zilean/blob/main/images/results.png)
 
+![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/jetstream1.png)
+
+![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/jetstream2.png)
+
+![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/jetstream3.png)
+
+
 4. API Rate limiting for avoiding cascading failures. 

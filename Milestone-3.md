@@ -1,3 +1,5 @@
+Zilean WeatherApp is hosted at http://149.165.153.6:30000/
+
 ## Deliverables
 
 - [x] Incorporate plotting the MERRA-2 dataset

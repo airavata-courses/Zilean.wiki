@@ -66,7 +66,7 @@ How does it work??
 
 ## 3) Incorporate message queue based communication between the services
 
-We have used Kafka for asynchronous communication between the services. We refereed [This](https://www.baeldung.com/ops/kafka-docker-setup) article to run and deploy Kafka inside our Kubernetes cluster
+We have used Kafka for asynchronous communication between the services. We refereed [this](https://www.baeldung.com/ops/kafka-docker-setup) article to run and deploy Kafka inside our Kubernetes cluster
 
 ## 4) Solving the Thundering herd problem
 

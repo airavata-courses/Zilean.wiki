@@ -5,7 +5,7 @@ Zilean WeatherApp is hosted at http://149.165.153.6:30000/
 - [x] Incorporate plotting the MERRA-2 dataset
 - [x] Build CI-CD Pipelines for all the microservices.
 - [x] Incorporate message queue based communication between the services
-- [x] Solving Thundering herd problem
+- [x] Solving the Thundering herd problem
 
 ## Updated Architecture
 
@@ -64,7 +64,11 @@ How does it work??
 - CircleCI will delete and recreate the deployment for that particular service. While recreating the deployment, Kubernetes will pull the new image from the docker hub
 
 
+## 3) Incorporate message queue based communication between the services
 
+We have used Kafka for asynchronous communication between the services. We refereed [This](https://www.baeldung.com/ops/kafka-docker-setup) article to run and deploy Kafka inside our Kubernetes cluster
+
+## 4) Solving the Thundering herd problem
 
 
 

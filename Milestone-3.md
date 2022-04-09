@@ -5,6 +5,7 @@ Zilean WeatherApp is hosted at http://149.165.153.6:30000/
 - [x] Incorporate plotting the MERRA-2 dataset
 - [x] Build CI-CD Pipelines for all the microservices.
 - [x] Incorporate message queue based communication between the services
+- [x] Solving Thundering herd problem
 
 ## Updated Architecture
 
@@ -43,5 +44,6 @@ After these steps, our Kubernetes cluster was deployed successfully. PFB screens
 ![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/pods.png)
 
 ![jetstream](https://github.com/airavata-courses/Zilean/blob/main/images/deployments.png)
+
 
 

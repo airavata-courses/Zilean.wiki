@@ -55,6 +55,7 @@ As you can see from the updated architecture, we have added MERRA-2 plotting fun
 ## 2) Build CI-CD Pipelines for all the microservices.
 
 We have used CircleCI for creating CI-CD pipelines for each microservice. 
+
 How does it work??
 
 - After modifying code for a particular microservice, push the code to the main branch for the microservice or submit an pull request to the main branch for the microservice.

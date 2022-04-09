@@ -56,13 +56,13 @@ As you can see from the updated architecture, we have added MERRA-2 plotting fun
 
 We have used CircleCI for creating CI-CD pipelines for each microservice. 
 How does it work??
-```
-* After modifying code for a particular microservice, push the code to the main branch for the microservice or submit an pull request to the main branch for the microservice.
-* CircleCI will run the test that we have written for that particular microservice
-* If the tests run successfully, CircleCI will build a docker image and push it to docker hub
-* CirclCI will ssh into the Jetstream server where our Kubernetes cluster is deployed.
-* CircleCI will delete and recreate the deployment for that particular service. While recreating the deployment, Kubernetes will pull the new image from the docker hub
-```
+
+- After modifying code for a particular microservice, push the code to the main branch for the microservice or submit an pull request to the main branch for the microservice.
+- CircleCI will run the test that we have written for that particular microservice
+- If the tests run successfully, CircleCI will build a docker image and push it to docker hub
+- CirclCI will ssh into the Jetstream server where our Kubernetes cluster is deployed.
+- CircleCI will delete and recreate the deployment for that particular service. While recreating the deployment, Kubernetes will pull the new image from the docker hub
+
 
 
 

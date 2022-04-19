@@ -71,5 +71,7 @@ We have used Kafka for asynchronous communication between the services. We refer
 
 ## 4) Solving the Thundering herd problem
 
+We have used Rate Limiters in API's by taking the limits from the project 2 load testing. 
+
 
 

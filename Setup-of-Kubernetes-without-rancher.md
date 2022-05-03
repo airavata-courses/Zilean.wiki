@@ -23,6 +23,8 @@ To check we copied correct file run below command
 
 3. To create Public IP run below command. If you already have Public IP you can skip this step. 
 
+You can also create public IP using exosphere or running below command 
+
        openstack floating ip create public
 
 4. To create an instance you need to create an instance-creation.sh file. Refer sample file. Copy contents of this file to your VM. 

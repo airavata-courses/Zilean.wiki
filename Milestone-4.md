@@ -87,6 +87,7 @@ kubectl get pv
 
 
 
+## Step 8: Deploy Custos
 
 
 

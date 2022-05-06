@@ -15,5 +15,9 @@ kubectl get all -n cert-manager
 
 ![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/cert-manager-setup.png)
 
-2) 
+2) Now,run this command
+
+```
+kubectl apply -f issuer.yaml
+```
 

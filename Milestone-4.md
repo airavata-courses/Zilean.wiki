@@ -52,6 +52,21 @@ Please refer our [Deploy-cert-manager](https://github.com/airavata-courses/Zilea
 Please refer our [Deploy keycloak](https://github.com/airavata-courses/Zilean/wiki/Step-4:-Deploy-keycloak) wiki for detailed description.
 
 
+## Step 5: Deploy Consul
+
+1) sure you are in consul foder and reun below commands
+
+```
+helm repo add hashicorp https://helm.releases.hashicorp.com
+kubectl apply -f pv.yaml,pv1.yaml
+kubectl apply -f storage.yaml
+helm install consul hashicorp/consul --version 0.31.1 -n vault --values config.yaml
+```
+
+## Step 6: Deploy Vault
+
+Please refer our [Deploy valut](https://github.com/airavata-courses/Zilean/wiki/Step-6:-Deploy-Vault) wiki for detailed description.
+
 ## Areas to improve
 
 ### 1. Pagination API

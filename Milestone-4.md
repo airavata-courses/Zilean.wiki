@@ -1,6 +1,7 @@
 
-## Deployment Setps
-Steps for setting up Kubernetes without Rancher - I will add a link for the page. 
+## Deployment Steps
+
+1. Steps 1: Steps for setting up Kubernetes with Rancher
 
 
 ## Areas to improve

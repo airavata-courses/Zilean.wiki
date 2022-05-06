@@ -50,7 +50,7 @@ Repeat the above steps for the third VM. Your final dashboard should look someth
 mkdir ~/.kube
 vi ~/.kube/config
 ```
-Paste the content of the Kubeconfig file and save it
+Paste the content of the Kubeconfig file and save it.
 3) Run below commands
 
 ```

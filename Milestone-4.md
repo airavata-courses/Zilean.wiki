@@ -93,7 +93,7 @@ kubectl get pv
 This is the final step of the deployment and it took a significant amount of time. We tried this step 3-4 times. 2 times we had to start from creating cluster to fix some issues.
 
 We referred both team [DSDummies](https://github.com/airavata-courses/DSDummies/wiki/Project-4) and team [CloudElves](https://github.com/airavata-courses/CloudElves/tree/custos-deployment) wiki for deploying this final step. Also, Gowtham helped a lot.
-We have deployed custos successfully at [js-170-1.jetstream-cloud.org](js-170-1.jetstream-cloud.org).
+We have deployed custos successfully at ```js-170-1.jetstream-cloud.org 
 PFB all custos pods running on master node.
 
 ![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/custos/custos-success.png)

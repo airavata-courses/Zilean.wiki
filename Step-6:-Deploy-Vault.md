@@ -20,7 +20,7 @@ Now go to http://{hostname}:443/ on the web browser and follow below steps.
 
 *  Type key shares as 5 and key threshold as 3 and click on initialize
 
-![](https://github.com/airavata-courses/Zilean/blob/main/images/vault/custos/vault-step-2.png)
+![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/vault/vault-step-2.png)
 
 * Now, download the keys and click on continue to unseal
 
@@ -30,7 +30,8 @@ Now go to http://{hostname}:443/ on the web browser and follow below steps.
 
 ```
 kubectl exec -ti vault-0 -n vault -- vault operator unseal
-``
+```
+
 Repeat this step 2 more times by using 2nd and 3rd keys as passwords from keys_base64 section of the downloaded file
 
 * Go to http://{hostname}:443/, it will look something like this

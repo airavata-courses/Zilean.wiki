@@ -1,6 +1,6 @@
 ## Disclaimer
-
-We initially tried [Without Rancher Deployment](https://github.com/airavata-courses/Zilean/wiki/Setup-of-Kubernetes-without-rancher) without Rancher, but later we have done our setup with Rancher.
+We were initially deploying custos on jetsreatm 2 but faced many issues. As mentioned by isuru, custos is having some known issues with js2 and hence we shifted to js1 for deployment. We were able to deploy keycloak on js2 after a lot of attempts but we scapped those instances when isuru suggested so and shifted to js1. On js1 also we had faced many issues and had to start from scratch multiple times but with the help of all other groups we were able to fix them.
+Below are our detailed custos deployment steps.
 
 
 ## Deployment Steps

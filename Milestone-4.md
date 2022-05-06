@@ -107,7 +107,7 @@ PFB all custos pods running on master node.
 
 ![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/custos/request-tenant.png)
 
-2) activate tenant
+2) Activate tenant
 
 ![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/custos/activate-tenant.png)
 

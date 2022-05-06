@@ -51,6 +51,18 @@ mkdir ~/.kube
 vi ~/.kube/config
 ```
 Paste the content of the Kubeconfig file and save it
-3) 
+3) Run below commands
 
+```
+curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
+curl -LO "https://dl.k8s.io/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl.sha256"
+sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl
+```
 
+4) After this, Kubernetes is set up on the master node and you can verify your cluster using below command
+
+```
+kubectl get nodes
+```
+
+![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/cluster-setup.png)

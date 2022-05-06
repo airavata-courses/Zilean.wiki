@@ -37,6 +37,13 @@ sudo mkdir /hashicorp/consul/data
 
 sudo chmod 777 -R /hashicorp
 ```
+
+```
+kubectl create namespace cert-manager
+kubectl create namespace keycloak
+kubectl create namespace vault
+kubectl create namespace custos 
+```
 Please refer our [Deploy-cert-manager](https://github.com/airavata-courses/Zilean/wiki/Step-3:-Deploy-cert-manager) wiki for detailed steps
 
 

@@ -36,5 +36,8 @@ Now, you master node is setup.
 3) Copy the command again and run this on the VM (whose IP address we mentioned above).
 
 Repeat the above steps for the third VM. Your final dashboard should look something like this.
+
+![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/kubernetes-cluster/final-cluster.png)
+
 ![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/kubernetes-cluster/kubernetes-cluster.png)
 

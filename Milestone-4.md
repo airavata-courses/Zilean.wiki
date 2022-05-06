@@ -54,7 +54,7 @@ Please refer our [Deploy keycloak](https://github.com/airavata-courses/Zilean/wi
 
 ## Step 5: Deploy Consul
 
-1) sure you are in consul foder and reun below commands
+Make sure you are in consul foder and reun below commands
 
 ```
 helm repo add hashicorp https://helm.releases.hashicorp.com

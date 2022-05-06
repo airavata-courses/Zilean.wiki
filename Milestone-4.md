@@ -2,6 +2,7 @@
 We were initially deploying custos on jetsreatm 2 but faced many issues. As mentioned by isuru, custos is having some known issues with js2 and hence we shifted to js1 for deployment. We were able to deploy keycloak on js2 after a lot of attempts but we scapped those instances when isuru suggested so and shifted to js1. On js1 also we had faced many issues and had to start from scratch multiple times but with the help of all other groups we were able to fix them.
 Below are our detailed custos deployment steps.
 
+We have deployed custos successfully at ```js-170-1.jetstream-cloud.org ```.
 
 ## Deployment Steps
 
@@ -93,7 +94,7 @@ kubectl get pv
 This is the final step of the deployment and it took a significant amount of time. We tried this step 3-4 times. 2 times we had to start from creating cluster to fix some issues.
 
 We referred both team [DSDummies](https://github.com/airavata-courses/DSDummies/wiki/Project-4) and team [CloudElves](https://github.com/airavata-courses/CloudElves/tree/custos-deployment) wiki for deploying this final step. Also, Gowtham helped a lot.
-We have deployed custos successfully at ```js-170-1.jetstream-cloud.org ```
+We have deployed custos successfully at ```js-170-1.jetstream-cloud.org ```.
 PFB all custos pods running on master node.
 
 ![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/custos/custos-success.png)

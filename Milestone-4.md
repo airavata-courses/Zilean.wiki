@@ -18,8 +18,26 @@ nslookup <ip_of_server>
 
 
 ## Step 2: Setting-up-Kubernetes-cluster
-Please refer our [Setting up Kubernetes on Master Node](https://github.com/airavata-courses/Zilean/wiki/Step-2:-Setting-up-Kubernetes-cluster) wiki for detailed description
+Please refer our [Setting up Kubernetes on Master Node](https://github.com/airavata-courses/Zilean/wiki/Step-2:-Setting-up-Kubernetes-cluster) wiki for detailed description.
 
+
+
+
+## Step 3: Deploy cert-manager
+
+Before starting with this step please create the below directories on all the nodes (one master, 2 workers) and give chmod 777 permission to hashicorp folder
+
+```
+sudo mkdir /bitnami
+sudo mkdir /bitnami/mysql
+sudo mkdir /bitnami/postgresql
+sudo mkdir /hashicorp
+sudo mkdir /hashicorp/consul
+sudo mkdir /hashicorp/consul/data
+
+sudo chmod 777 -R /hashicorp
+```
+Please refer our ![Deploy cert-manager](https://github.com/airavata-courses/Zilean/wiki/Step-3:-Deploy-cert-manager) wiki for detailed steps
 
 
 ## Areas to improve

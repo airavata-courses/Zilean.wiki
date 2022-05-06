@@ -1,5 +1,5 @@
 
-You should have 3 VM's [medium size(CPU: 6, Mem: 16 GB, Disk: 60 GB)] ready from this step part from the one which is running Rancher.
+You should have 3 VM's [medium size(CPU: 6, Mem: 16 GB, Disk: 60 GB)] ready from this step apart from the one which is running Rancher.
 
 ## Setting up master node
 

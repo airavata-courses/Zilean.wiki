@@ -3,7 +3,4 @@
 ## Deliverables
 
 
-## Updated Architecture
-
-
 ## Endpoints 

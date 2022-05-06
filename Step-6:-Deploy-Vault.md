@@ -36,7 +36,7 @@ Repeat this step 2 more times by using 2nd and 3rd keys as passwords from keys_b
 
 * Go to http://{hostname}:443/, it will look something like this
 
-![](https://github.com/airavata-courses/Zilean/blob/main/images/vault/custos/vault-step-4.png)
+![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/vault/vault-step-4.png)
 
 * Paste root_token from the downloaded file in token field and click on sign in. If you get an page similar to below then your vault is deployed successfully.
 

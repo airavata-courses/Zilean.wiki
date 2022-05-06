@@ -4,7 +4,7 @@ You should have 3 VM's [medium size(CPU: 6, Mem: 16 GB, Disk: 60 GB)] ready from
 ## Setting up master node
 
 1) Login to your Rancher dashboard. Click on Add Cluster at the top of the page.
-[](https://github.com/airavata-courses/Zilean/blob/main/images/custos/kubernetes-cluster/add-cluster.png)
+[zxc](https://github.com/airavata-courses/Zilean/blob/main/images/custos/kubernetes-cluster/add-cluster.png)
 
 2) Select existing nodes.
 3) Give any Cluster Name of your choice and use Networking as Calico. Rest keep everything as default.

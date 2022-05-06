@@ -17,7 +17,8 @@ nslookup <ip_of_server>
    If your server doesn't have any domain name associated with it you can add it using any free service provides like https://www.duckdns.org/ 
 
 
-## Step 2: [Setting up Kubernetes on Master Node](https://github.com/airavata-courses/Zilean/wiki/Step-1:-Install-Kubernetes-with-Rancher)
+## Step 2: Setting-up-Kubernetes-cluster
+Please refer our [Setting up Kubernetes on Master Node](https://github.com/airavata-courses/Zilean/wiki/Step-2:-Setting-up-Kubernetes-cluster) wiki for detailed description
 
 
 

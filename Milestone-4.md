@@ -1,13 +1,11 @@
 
-## Deliverables
+## Deployment Setps
 Steps for setting up Kubernetes without Rancher - I will add a link for the page. 
-
-## Endpoints 
 
 
 ## Areas to improve
 
-### Pagination API
+### 1. Pagination API
 
 #### Current Scenario
 
@@ -21,7 +19,7 @@ Use value-based or cursor-based pagination which takes O(logN)
 https://api.slack.com/docs/pagination
 
 
-### Delete API
+### 2. Delete API
 
 #### Current Scenario 
 Hard deletes are used instead of soft deletes 
@@ -32,7 +30,7 @@ Hard deletes are used instead of soft deletes
 #### Solution Scenario
 Database tables should have an isDeleted field which can be set as true if it should be deleted and later a CRON should be set which takes the job of hard deleting at a later point in time. 
 
-### Arrange Act Assert Pattern
+### 3. Arrange Act Assert Pattern
 	
 #### Current Scenario 
 Currently, all the tests are not written in a standard arranged act assert pattern. 
@@ -48,7 +46,7 @@ All assets must be at the last, arrange phase has all data collection, act phase
 https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/
 
 
-### Documentation
+### 4. Documentation
 
 #### Current Scenario
 Kafka topics and its event message samples are not provided hence it's difficult to know how the logic works.
@@ -59,7 +57,7 @@ Kafka topics and its event message samples are not provided hence it's difficult
 Proper documentation for Kafka topics and their sample event messages should be provided.
 
 
-### Contract Driven Testing
+### 5. Contract Driven Testing
 
 #### Current Scenario:
 I am not able to find any contract-driven tests that validate response attributes between two microservices
@@ -68,14 +66,14 @@ I am not able to find any contract-driven tests that validate response attribute
 Enforcing contract-driven tests in microservices build pipelines will help developers to push changes that have dependencies with downstream or upstream microservices.
 https://www.ibm.com/garage/method/practices/code/contract-driven-testing/
 
-### Performance Tests 
+### 6. Performance Tests 
 #### Current Scenario
 By running the performance tests on Jmeter we found out that most of the APIs are taking a lot of time to process some of the requests.  
 #### Solution
 Optimize most of the API response time.
 
 
-### Distributed Tracing 
+### 7. Distributed Tracing 
 #### Current Scenario
 No log tracing was found between microservices which can help to trace the request end to end.
 #### Solution 

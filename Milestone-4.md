@@ -5,7 +5,8 @@ We initially tried [Without Rancher Deployment](https://github.com/airavata-cour
 
 ## Deployment Steps
 
-1. Steps 1: To complete step 1 please follow step's given by team terra: [Install Rancher](https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1)
+## 1. Step 1 Installing Rancher
+To complete step 1 please follow step's given by team terra: [Install Rancher](https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1)
 Only information that is missing from their wiki is how to get the domain name of your server.
 You can run below command to get domain name of your server.
 

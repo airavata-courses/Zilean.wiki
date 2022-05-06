@@ -19,5 +19,6 @@ kubectl get all -n cert-manager
 
 ```
 kubectl apply -f issuer.yaml
+cd ..
 ```
 

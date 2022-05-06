@@ -40,7 +40,7 @@ Repeat this step 2 more times by using 2nd and 3rd keys as passwords from keys_b
 
 * Paste root_token from the downloaded file in token field and click on sign in. If you get an page similar to below then your vault is deployed successfully.
 
-![](https://github.com/airavata-courses/Zilean/blob/main/images/vault/custos/vault-step-5.png)
+![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/vault/vault-step-5.png)
 
 As you can see from the below screenshot, the vault-0 pod which was previously in 0/1 READY status is now in 1/1 READY status
 

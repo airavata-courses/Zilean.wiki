@@ -67,6 +67,29 @@ helm install consul hashicorp/consul --version 0.31.1 -n vault --values config.y
 
 Please refer our [Deploy valut](https://github.com/airavata-courses/Zilean/wiki/Step-6:-Deploy-Vault) wiki for detailed description.
 
+
+## Step 7: Deploy MySQL
+
+Make sure you are in mysql folder and run below command
+
+```
+kubectl apply -f pv.yaml
+kubectl apply -f pv1.yaml
+helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
+```
+
+run below command and the output should be similar to this
+
+```
+kubectl get pv
+```
+![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/mysql-success.png)
+
+
+
+
+
+
 ## Areas to improve
 
 ### 1. Pagination API

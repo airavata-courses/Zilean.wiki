@@ -93,8 +93,7 @@ kubectl get pv
 This is the final step of the deployment and it took a significant amount of time. We tried this step 3-4 times. 2 times we had to start from creating cluster to fix some issues.
 
 We referred both team [DSDummies](https://github.com/airavata-courses/DSDummies/wiki/Project-4) and team [CloudElves](https://github.com/airavata-courses/CloudElves/tree/custos-deployment) wiki for deploying this final step but were not able to do it.
-
-We have custos deployment using SDK's and have submitted final report in canvas.
+For performance testing, we have used development server custos instance. We have tested performance of most of the endpoints using SDK's and have submitted final report in canvas.
 
 
 ## Areas to improve

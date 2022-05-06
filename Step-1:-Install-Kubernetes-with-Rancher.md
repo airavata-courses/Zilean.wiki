@@ -24,3 +24,17 @@ You should have 3 VM's [medium size(CPU: 6, Mem: 16 GB, Disk: 60 GB)] ready from
 Wait for 5-10 mins. You should see the cluster to be in Active state.
 
 Now, you master node is setup.
+
+
+## Setting up worker nodes
+
+1) Now, on the home screen click on three dots of the cluster you setup. Click on Edit.
+2) Go to the bottom. And now select worker as Node role and update the IP address of a different VM. This VM will act as a worker node.
+
+![](github.com/airavata-courses/Zilean/blob/main/images/custos/kubernetes-cluster/worker.png)
+
+3) Copy the command again and run this on the VM (whose IP address we mentioned above).
+
+Repeat the above steps for the third VM. Your final dashboard should look something like this.
+![](github.com/airavata-courses/Zilean/blob/main/images/custos/kubernetes-cluster/kubernetes-cluster.png)
+

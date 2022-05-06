@@ -1,3 +1,7 @@
+## Disclaimer
+
+We initially tried [Without Rancher Deployment](https://github.com/airavata-courses/Zilean/wiki/Setup-of-Kubernetes-without-rancher) without Rancher, but later we have done our setup with Rancher.
+
 
 ## Deployment Steps
 

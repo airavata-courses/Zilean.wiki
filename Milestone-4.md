@@ -47,6 +47,11 @@ kubectl create namespace custos
 Please refer our [Deploy-cert-manager](https://github.com/airavata-courses/Zilean/wiki/Step-3:-Deploy-cert-manager) wiki for detailed steps
 
 
+## Step 4: Deploy keycloak
+
+Please refer our [Deploy keycloak](https://github.com/airavata-courses/Zilean/wiki/Step-4:-Deploy-keycloak) wiki for detailed description.
+
+
 ## Areas to improve
 
 ### 1. Pagination API

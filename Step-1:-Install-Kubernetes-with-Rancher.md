@@ -41,3 +41,16 @@ Repeat the above steps for the third VM. Your final dashboard should look someth
 
 ![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/kubernetes-cluster/kubernetes-cluster.png)
 
+## Configuring Kubernetes on master node
+
+1) Copy the config files content mentioned in the above screenshot from the top right corner
+2) Login to master node and follow below steps
+
+```
+mkdir ~/.kube
+vi ~/.kube/config
+```
+Paste the content of the Kubeconfig file and save it
+3) 
+
+

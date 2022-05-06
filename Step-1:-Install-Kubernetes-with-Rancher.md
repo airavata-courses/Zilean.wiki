@@ -18,3 +18,9 @@ You should have 3 VM's [medium size(CPU: 6, Mem: 16 GB, Disk: 60 GB)] ready from
 ![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/kubernetes-cluster/master-ip.png)
 
 6) Enter the public IP address on any one VM and give a node name. You can ignore the field Node Internal address.
+
+7) Now, copy the command and run this command on the VM whose IP address you mentioned.
+8) After a minute you should get a message. Node registered.
+Wait for 5-10 mins. You should see the cluster to be in Active state.
+
+Now, you master node is setup.

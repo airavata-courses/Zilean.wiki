@@ -5,8 +5,7 @@ We initially tried [Without Rancher Deployment](https://github.com/airavata-cour
 
 ## Deployment Steps
 
-1. Steps 1: Steps for setting up Kubernetes with Rancher
-
+1. Steps 1: [Install Kubernetes with Rancher](https://github.com/airavata-courses/Zilean/wiki/Step-1:-Install-Kubernetes-with-Rancher)
 
 ## Areas to improve
 

@@ -6,6 +6,8 @@ We have deployed custos successfully at ```js-170-1.jetstream-cloud.org ```.
 
 Please note we have done all the performance testing on custos development server as our deployment was not working at that point in time.
 
+Here is the [Postman documentation](https://documenter.getpostman.com/view/18046937/UyrHeYXh#14f230fb-c1c5-4407-9dbd-ae14fbeaebbf) for all the endpoints that we tested.
+
 ## Deployment Steps
 
 ## Step 1: Installing Rancher

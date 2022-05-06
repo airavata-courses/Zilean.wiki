@@ -4,6 +4,8 @@ Below are our detailed custos deployment steps.
 
 We have deployed custos successfully at ```js-170-1.jetstream-cloud.org ```.
 
+Please note we have done all the performance testing on custos development server as our deployment was not working at that point in time.
+
 ## Deployment Steps
 
 ## Step 1: Installing Rancher

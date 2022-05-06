@@ -37,7 +37,7 @@ sudo mkdir /hashicorp/consul/data
 
 sudo chmod 777 -R /hashicorp
 ```
-Please refer our ![Deploy cert-manager](https://github.com/airavata-courses/Zilean/wiki/Step-3:-Deploy-cert-manager) wiki for detailed steps
+Please refer our [Deploy-cert-manager](https://github.com/airavata-courses/Zilean/wiki/Step-3:-Deploy-cert-manager) wiki for detailed steps
 
 
 ## Areas to improve

@@ -7,34 +7,34 @@ Steps for setting up Kubernetes without Rancher - I will add a link for the page
 
 ## Areas to improve
 
-###Pagination API
+### Pagination API
 
-####Current Scenario
+#### Current Scenario
 
 Paginated API used in most of the services like tenant services etc use offset-based pagination.
 Queries have offset and limit which take 0(N) to do the pagination
 	
 
-####Solution Scenario
+#### Solution Scenario
 
 Use value-based or cursor-based pagination which takes O(logN)
 https://api.slack.com/docs/pagination
 
 
-###Delete API
+### Delete API
 
-####Current Scenario 
+#### Current Scenario 
 Hard deletes are used instead of soft deletes 
 
 
 
 
-####Solution Scenario
+#### Solution Scenario
 Database tables should have an isDeleted field which can be set as true if it should be deleted and later a CRON should be set which takes the job of hard deleting at a later point in time. 
 
-###Arrange Act Assert Pattern
+### Arrange Act Assert Pattern
 	
-####Current Scenario 
+#### Current Scenario 
 Currently, all the tests are not written in a standard arranged act assert pattern. 
 All assets must be at the last, arrange phase has all data collection, act phase is for storing expected values 
 
@@ -44,39 +44,39 @@ All assets must be at the last, arrange phase has all data collection, act phase
  
 
 		
-####Solution Scenario
+#### Solution Scenario
 https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/
 
 
-###Documentation
+### Documentation
 
-####Current Scenario
+#### Current Scenario
 Kafka topics and its event message samples are not provided hence it's difficult to know how the logic works.
 
 
 
-####Solution Scenario
+#### Solution Scenario
 Proper documentation for Kafka topics and their sample event messages should be provided.
 
 
-###Contract Driven Testing
+### Contract Driven Testing
 
-####Current Scenario:
+#### Current Scenario:
 I am not able to find any contract-driven tests that validate response attributes between two microservices
 
-####Solution Scenario
+#### Solution Scenario
 Enforcing contract-driven tests in microservices build pipelines will help developers to push changes that have dependencies with downstream or upstream microservices.
 https://www.ibm.com/garage/method/practices/code/contract-driven-testing/
 
-###Performance Tests 
-####Current Scenario
+### Performance Tests 
+#### Current Scenario
 By running the performance tests on Jmeter we found out that most of the APIs are taking a lot of time to process some of the requests.  
-####Solution
+#### Solution
 Optimize most of the API response time.
 
 
-###Distributed Tracing 
-####Current Scenario
+### Distributed Tracing 
+#### Current Scenario
 No log tracing was found between microservices which can help to trace the request end to end.
-####Solution 
+#### Solution 
 Distributed log tracing like Zipkin, jaeger 

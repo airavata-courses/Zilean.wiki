@@ -15,7 +15,7 @@ kubectl get all -n cert-manager
 
 ![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/cert-manager-setup.png)
 
-2) Now,run this command
+2) Wait for around 5 minutes before running below command as cert-manager can take some time to set up. Else, it will create issues in further steps.
 
 ```
 kubectl apply -f issuer.yaml

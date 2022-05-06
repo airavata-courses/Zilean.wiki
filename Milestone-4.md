@@ -13,7 +13,7 @@ You can run below command to get domain name of your server.
 nslookup <ip_of_server>
 ```
 
-If your server doesn't have any domain name associated with it you can add it using any free service provides like https://www.duckdns.org/ 
+   If your server doesn't have any domain name associated with it you can add it using any free service provides like https://www.duckdns.org/ 
 
 ## Areas to improve
 

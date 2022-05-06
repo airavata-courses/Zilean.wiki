@@ -37,6 +37,7 @@ sudo mkdir /hashicorp/consul/data
 
 sudo chmod 777 -R /hashicorp
 ```
+Now, create 4 namespaces required for next steps using below commands
 
 ```
 kubectl create namespace cert-manager

@@ -15,7 +15,7 @@ At this point, your output should something like this
 
 ![](https://github.com/airavata-courses/Zilean/blob/main/images/custos/vault/vault-step-1.png)
 
-Note: See this status of pod/vault-0 which is in 0/1 READY status
+Note: See this status of pod/vault-0 which is in 0/1 READY status.
 Now go to http://{hostname}:443/ on the web browser and follow below steps.
 
 *  Type key shares as 5 and key threshold as 3 and click on initialize
